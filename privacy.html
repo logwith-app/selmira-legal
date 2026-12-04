@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Selmira プライバシーポリシー</title>
+  <style>
+  :root {
+    color-scheme: light dark;
+    --bg: #faf9fc;
+    --surface: #ffffff;
+    --border: #ece7f0;
+    --text: #1c191f;
+    --muted: #5d5664;
+    --accent: #db2777;
+    --accent-bg: #fdf2f8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #131116;
+      --surface: #1d1a21;
+      --border: #312b38;
+      --text: #f3eff6;
+      --muted: #b0a7ba;
+      --accent: #f472b6;
+      --accent-bg: #331929;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 24px 16px 48px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic UI", "Meiryo", sans-serif;
+    line-height: 1.75;
+  }
+  main { max-width: 760px; margin: 0 auto; }
+  header { margin-bottom: 20px; }
+  nav { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+  .nav-link {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+  }
+  .nav-link.active {
+    border-color: var(--accent);
+    background: var(--accent-bg);
+    color: var(--accent);
+  }
+  h1 { margin: 0 0 10px; font-size: 24px; line-height: 1.35; }
+  .meta {
+    padding: 12px 14px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--muted);
+    font-size: 13.5px;
+  }
+  .meta a, footer a, .doc-link { color: var(--accent); }
+  .card {
+    margin-top: 14px;
+    padding: 16px 18px;
+    border-radius: 14px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+  }
+  .card h2 { margin: 0 0 8px; font-size: 16.5px; line-height: 1.45; }
+  .card p { margin: 0 0 8px; font-size: 14.5px; color: var(--muted); }
+  .card p:last-child { margin-bottom: 0; }
+  footer { margin-top: 24px; text-align: center; font-size: 13px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <nav>
+        <a class="nav-link" href="./index.html">サポート</a>
+        <a class="nav-link" href="./terms.html">利用規約</a>
+        <a class="nav-link active" href="./privacy.html">プライバシーポリシー</a>
+      </nav>
+      <h1>Selmira プライバシーポリシー</h1>
+      <div class="meta">
+        施行日：2026年12月4日 ／ 版：2026-12-04-v1<br />
+        提供者：Selmira 運営者 ／ お問い合わせ：<a href="mailto:logwith27@gmail.com">logwith27@gmail.com</a>
+      </div>
+    </header>
+
+    <section class="card">
+      <h2>1. 基本方針</h2>
+      <p>Selmira 運営者（以下「当運営」といいます）は、iOS アプリ「Selmira（Natural Beauty &amp; Selfie Cam）」（以下「本アプリ」といいます）における利用者のプライバシーを尊重します。本アプリはオフライン完結型の静止画カメラ・写真編集アプリであり、撮影・編集された写真や顔データを外部サーバーへ送信・収集することはありません。</p>
+    </section>
+
+    <section class="card">
+      <h2>2. カメラおよび顔データ（ARKit / Vision）の取り扱い</h2>
+      <p>本アプリは、リアルタイム美顔補正・バーチャルメイク・背景ぼかし・静止画美顔編集を提供するため、Apple が提供する TrueDepth カメラ / ARKit および Vision フレームワークを用いて顔の輪郭・目・鼻・口等の位置情報を取得します。</p>
+      <p>これらの顔データはすべてお使いの端末メモリ上でリアルタイムに画像処理を行うためだけに使用され、撮影・画面終了時に破棄されます。顔データの外部サーバー送信、第三者への共有、生体認証や個人特定目的での利用・保存は一切行いません。</p>
+    </section>
+
+    <section class="card">
+      <h2>3. 写真ライブラリおよび端末内保存データ</h2>
+      <p>本アプリは、利用者が明示的に選択した写真の読み込み、および編集・撮影した写真のカメラロール保存のためにのみ写真ライブラリへアクセスします。</p>
+      <p>美顔・メイクの調整値、マイレシピ（比較バー）、お気に入りフィルター、お気に入りフォトフレーム・履歴、アプリ設定は、すべて端末内のローカルストレージ（UserDefaults / AsyncStorage）にのみ保存されます。アプリを削除すると端末内の設定データも削除されます。</p>
+    </section>
+
+    <section class="card">
+      <h2>4. 広告・トラッキング・外部送信について</h2>
+      <p>本アプリは広告配信 SDK および行動追跡・トラッキング用 SDK を一切組み込んでいません。App Tracking Transparency（ATT）による他社アプリ横断の追跡も行いません。</p>
+    </section>
+
+    <section class="card">
+      <h2>5. アプリ内課金（App Store）</h2>
+      <p>有料プラン（Selmira Pro）の決済および購入状態の管理は、Apple Inc. の App Store（StoreKit）を通じて行われます。当運営がクレジットカード番号等の決済情報を直接取得・保持することはありません。</p>
+    </section>
+
+    <section class="card">
+      <h2>6. お問い合わせ時にご提供いただく情報</h2>
+      <p>メール等でサポートへお問い合わせいただいた場合、ご送信いただいたメールアドレスおよびお問い合わせ内容は、ご返信・不具合調査・サポート対応の目的のみに使用し、法令に基づく場合を除き第三者へ提供しません。</p>
+    </section>
+
+    <section class="card">
+      <h2>7. プライバシーポリシーの変更</h2>
+      <p>当運営は、法令改正や本アプリの機能変更等に応じて、本ポリシーを改定することがあります。重要な変更がある場合は、本ページ上の掲載またはアプリ内のお知らせにより周知します。</p>
+    </section>
+
+    <section class="card">
+      <h2>8. お問い合わせ窓口</h2>
+      <p>本ポリシーに関するお問い合わせは、以下までご連絡ください。</p>
+      <p>Selmira 運営者：<a class="doc-link" href="mailto:logwith27@gmail.com">logwith27@gmail.com</a></p>
+    </section>
+
+    <footer>
+      Selmira 運営者 ・ <a href="mailto:logwith27@gmail.com">logwith27@gmail.com</a>
+    </footer>
+  </main>
+</body>
+</html>
