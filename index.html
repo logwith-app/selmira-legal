@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Selmira サポート・法務情報</title>
+  <style>
+  :root {
+    color-scheme: light dark;
+    --bg: #faf9fc;
+    --surface: #ffffff;
+    --border: #ece7f0;
+    --text: #1c191f;
+    --muted: #5d5664;
+    --accent: #db2777;
+    --accent-bg: #fdf2f8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #131116;
+      --surface: #1d1a21;
+      --border: #312b38;
+      --text: #f3eff6;
+      --muted: #b0a7ba;
+      --accent: #f472b6;
+      --accent-bg: #331929;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 24px 16px 48px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic UI", "Meiryo", sans-serif;
+    line-height: 1.75;
+  }
+  main { max-width: 760px; margin: 0 auto; }
+  header { margin-bottom: 20px; }
+  nav { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+  .nav-link {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+  }
+  .nav-link.active {
+    border-color: var(--accent);
+    background: var(--accent-bg);
+    color: var(--accent);
+  }
+  h1 { margin: 0 0 10px; font-size: 24px; line-height: 1.35; }
+  .meta {
+    padding: 12px 14px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--muted);
+    font-size: 13.5px;
+  }
+  .meta a, footer a, .doc-link { color: var(--accent); }
+  .card {
+    margin-top: 14px;
+    padding: 16px 18px;
+    border-radius: 14px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+  }
+  .card h2 { margin: 0 0 8px; font-size: 16.5px; line-height: 1.45; }
+  .card p { margin: 0 0 8px; font-size: 14.5px; color: var(--muted); }
+  .card p:last-child { margin-bottom: 0; }
+  .link-list { display: grid; gap: 12px; margin-top: 16px; }
+  .doc-card {
+    display: block;
+    padding: 16px 18px;
+    border-radius: 14px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    text-decoration: none;
+    color: var(--text);
+  }
+  .doc-card strong { display: block; font-size: 17px; color: var(--accent); margin-bottom: 4px; }
+  .doc-card span { font-size: 14px; color: var(--muted); }
+  footer { margin-top: 24px; text-align: center; font-size: 13px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <nav>
+        <a class="nav-link active" href="./index.html">サポート</a>
+        <a class="nav-link" href="./terms.html">利用規約</a>
+        <a class="nav-link" href="./privacy.html">プライバシーポリシー</a>
+      </nav>
+      <h1>Selmira サポート・法務情報</h1>
+      <div class="meta">
+        アプリ名：Selmira（Natural Beauty &amp; Selfie Cam）<br />
+        施行日：2026年12月4日 ／ 版：2026-12-04-v1<br />
+        提供者：Selmira 運営者 ／ お問い合わせ：<a href="mailto:logwith27@gmail.com">logwith27@gmail.com</a>
+      </div>
+    </header>
+
+    <div class="link-list">
+      <a class="doc-card" href="./terms.html">
+        <strong>利用規約</strong>
+        <span>Selmira の利用条件・Selmira Pro プラン・自動更新および解約方法・禁止事項・免責事項について定めています。</span>
+      </a>
+      <a class="doc-card" href="./privacy.html">
+        <strong>プライバシーポリシー</strong>
+        <span>オンデバイス顔認識（ARKit / Vision）・写真および設定データの端末内保存・外部送信を行わない方針について定めています。</span>
+      </a>
+    </div>
+
+    <section class="card">
+      <h2>よくある質問（FAQ）</h2>
+      <p><strong>Q. 撮影した写真や顔データは外部サーバーへ送信されますか？</strong><br />
+      いいえ。美顔補正・メイク・フィルター・背景ぼかし・スポット補正・フォトフレーム合成はすべてお使いの iPhone 端末内（オンデバイス）で処理され、外部サーバーへ送信されることはありません。</p>
+      <p><strong>Q. カメラや写真へのアクセス許可を変更したい</strong><br />
+      iPhone の「設定」アプリ &gt;「Selmira」から、カメラおよび写真のアクセス権限をいつでも変更できます。</p>
+      <p><strong>Q. 機種変更後に Pro プランを復元したい</strong><br />
+      同じ Apple Account でサインインした状態で、Selmira アプリ内の購入画面または設定から「購入を復元」をタップしてください。</p>
+    </section>
+
+    <section class="card">
+      <h2>お問い合わせ</h2>
+      <p>不具合のご報告・ご要望・課金に関するお問い合わせは、以下のメールアドレスまでご連絡ください。</p>
+      <p>メール：<a class="doc-link" href="mailto:logwith27@gmail.com">logwith27@gmail.com</a></p>
+      <p>※ お問い合わせの際は、お使いの機種名・iOS バージョン・アプリバージョン・症状をご記載いただくと確認がスムーズです。</p>
+    </section>
+
+    <footer>
+      Selmira 運営者 ・ <a href="mailto:logwith27@gmail.com">logwith27@gmail.com</a>
+    </footer>
+  </main>
+</body>
+</html>
